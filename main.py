@@ -1,9 +1,9 @@
 import os
 
 SENTENCE = (
-    "Agents will ship better everyday apps by the end of 2027 because "
-    "they can watch every stumble, patch it overnight, and never fall "
-    "in love with yesterday's design."
+    "By late 2027 agents will ship better everyday apps than humans, "
+    "because they learn from every tap, patch by morning, and feel "
+    "no pride defending yesterday's design."
 )
 
 
